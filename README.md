@@ -286,6 +286,7 @@ It is so easy to start with Power BI, but hard to master it.
 * [Coolors](https://coolors.co/) - The super fast color schemes generator.
 * [Online Image Color Picker](https://pinetools.com/image-color-picker) 
 * [Palettes and Theme Generator tool](https://gallery.powerbi.tips/) - powerbi.tips
+* [Mokkup.ai](https://www.mokkup.ai/) - A dashboard wireframing tool for designing and prototyping Power BI dashboards before development.
 * [Tabular Editor](https://github.com/TabularEditor/tabulareditor.github.io) - Tabular Editor provides an intuitive hierarchical view of every object in your Tabular Model metadata. 
     * [Tabular Editor Rocks!](https://powerbi.tips/2020/04/tabular-editor-rocks/) - Mike Carlo
     
